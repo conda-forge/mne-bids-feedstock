@@ -67,6 +67,7 @@ about:
 
 extra:
   recipe-maintainers:
+    - scott-huberty
     - larsoner
     - jasmainak
     - sappelhoff
